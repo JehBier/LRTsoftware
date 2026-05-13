@@ -1,0 +1,8 @@
+opencv-python
+easyocr
+numpy
+
+
+python -m venv {name}
+{name}\Scripts\activate
+Ctrl+shift+p -> "python:select interpreter" -> choose workspace

@@ -1,0 +1,19 @@
+LRTsoftware
+├── data/
+│   ├── raw/               # Original images from the "cameras"
+│   ├── processed/         # Images after Phase 1 & 2 (grayscale, cropped)
+│   └── qr_codes/          # Images for Phase 3 tagging
+├── models/                # Saved weights for OCR (PaddleOCR/EasyOCR)
+├── src/
+│   ├── digit_recog.py     # Phase 1: Logic for reading numbers
+│   ├── preprocessing.py   # Phase 2: Shadow/blur/rotation handling
+│   ├── qr_reader.py       # Phase 3: Train ID mapping (routing of data rip)
+│   └── dashboard.py       # Phase 4 & 5: Streamlit (mayb)/UI code
+├── notebooks/             # For testing snippets of OpenCV code
+├── requirements.txt       # List of libraries (opencv, paddleocr, etc.)
+└── main.py                # The entry point that ties it all together
+
+
+
+
+
