@@ -6,3 +6,7 @@ numpy
 python -m venv {name}
 {name}\Scripts\activate
 Ctrl+shift+p -> "python:select interpreter" -> choose workspace
+
+-r:
+pip install opencv-python easyocr matplotlib numpy
+python -c "import cv2; import easyocr; print('OpenCV:', cv2.__version__); print('ready!')"
